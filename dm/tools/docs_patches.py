@@ -306,6 +306,7 @@ PATCH_LEDGER = [   # (title ID, the BINDING entry's 'what', entry {'class', 'why
     ('01007EF00011E000', '60 fps frame step and render scale (ksys::VFR)', {'class': 'enhance', 'why': '60 fps and a render scale choice'}),
     ('01008DB008C2C000', 'dress-up slots: an empty slot skips the call that reads its handle', {'class': 'compat', 'why': "the game's dress-up function reads an outfit part's handle without checking that the part has loaded: a null read 1.5 s into the title screen, 2 of 12 cold boots measured by nx2android on Pokémon Sword on another handheld; no load pace is a Horizon guarantee; not seen on the AYN Thor here: kept as a guard"}),
     ('010093801237C000', 'cutscene frame time from the game clock at a 60 fps target', {'class': 'enhance', 'why': 'cutscenes at the 60 fps target'}),
+    ('0100A3900C3E2000', 'the base clock uses the host frame step', {'class': 'enhance', 'why': 'optional 60 fps with a real-time clock: the console runs at 30'}),
     ('0100A6301214E000', 'Unity QualitySettings.vSyncCount held at 1', {'class': 'enhance', 'why': '60 fps: the game asks for a vsync count of 2'}),
     ('0100ACD0163D0000', 'task ring push and pop barriers', {'class': 'repair', 'why': "a memory-order race in the engine's task ring: a dropped task and a hang", 'retire': _ORDER + " (UE3's task ring)"}),
     ('0100ACD0163D0000', "UE3's GMalloc setup skipped, the host allocator in (hle_uemalloc.c)", {'class': 'repair', 'why': "UE3's allocator reserves 37 GB of pools the host cannot give",
