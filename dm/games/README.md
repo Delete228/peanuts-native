@@ -107,6 +107,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [Dead Cells](0100646009FBE000/README.md) | `0100646009FBE000` | 1.25.0 | 13.3.5 | Heaps / HashLink (HL/C) | NVN |
 | [DEAD OR ALIVE Xtreme 3 Scarlet](01009CC00C97C000/README.md) | `01009CC00C97C000` | 1.0.6 | 6.4.2 | Koei Tecmo's KTGL | NVN <!-- PEANUTS: Peanuts-only profile --> |
 | [Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2](0100AD80208A8000/README.md) | `0100AD80208A8000` | 1.80 | 16.2.3 | Unreal Engine 5.3.2 | NVN <!-- PEANUTS: Peanuts-only profile --> |
+| [Dreadout 2](010032B01C6F2000/README.md) | `010032B01C6F2000` | 0.7 | 15.3.2 | Unreal Engine 4 (NVN) | NVN → Vulkan |
 | [Diablo III: Eternal Collection](01001B300B9BE000/README.md) | `01001B300B9BE000` | 2.7.7.92380 | 8.2.0 | Blizzard's engine, FMOD | NVN |
 | [Digimon Story Time Stranger](010062E01FE0C000/README.md) | `010062E01FE0C000` | 1.2.2 | 20.5.21 | Media.Vision's engine (MVGL archives), CRIWARE | NVN <!-- PEANUTS: Peanuts-only profile --> |
 | [Digimon Story Cyber Sleuth: Complete Edition](010014E00DB56000/README.md) | `010014E00DB56000` | 1.0.3 | 6.4.0 | Media.Vision MVGL | OpenGL |
@@ -170,6 +171,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [Mario Tennis Fever](0400D4201C6EA000/README.md) | `0400D4201C6EA000` | v327680 (Switch 2) | 20.5.17 (Ounce) | Camelot's engine, NintendoWare | NVN2 |
 | [Mario vs. Donkey Kong](0100B99019412000/README.md) | `0100B99019412000` | 1.0.1 (cartridge base) | 15.3.0 | Nintendo (sead / agl / gsys) | NVN |
 | [Master Detective Archives: RAIN CODE](0100149019460000/README.md) | `0100149019460000` | 1.4.0 | 14.3.0 | Unreal Engine 4 | NVN <!-- PEANUTS: Peanuts-only profile --> |
+| [Melatonin](010012301932A000/README.md) | `010012301932A000` | 231013_2 (provisional; plays on Android with Turnip) | 14.3.1 | Unity 2021.3.8f1 IL2CPP, FMOD | NVN <!-- PEANUTS: Peanuts-only profile, provisional --> |
 | [Metroid Dread](010093801237C000/README.md) | `010093801237C000` | 2.1.0 | 11.4.3 | MercurySteam's engine | NVN |
 | [Metroid Prime Remastered](010012101468C000/README.md) | `010012101468C000` | 1.0.0 (base) | 12.3.1 | Retro Studios' engine | NVN |
 | [Mighty Morphin Power Rangers: Rita's Rewind](0100CAC01C2E4000/README.md) | `0100CAC01C2E4000` | 1.0.7 (Android bring-up) | 17.5.4 | Digital Eclipse | NVN <!-- PEANUTS: Peanuts-only profile --> |
@@ -211,7 +213,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [PICROSS S7](01009B2016104000/README.md) | `01009B2016104000` | 1.2.0 | 12.3.6 | Unity 2019.4.29f1 IL2CPP | NVN <!-- PEANUTS: Peanuts-only profile, provisional --> |
 | [PICROSS S8](01002CE017D26000/README.md) | `01002CE017D26000` | 1.0.0 (base) | 13.3.2 | Unity 2019.4.35f1 IL2CPP | NVN <!-- PEANUTS: Peanuts-only profile, provisional --> |
 | [PICROSS S9](010021A0197BA000/README.md) | `010021A0197BA000` | 1.0.0 (base) | 14.3.0 | Unity 2019.4.40f1 IL2CPP | NVN <!-- PEANUTS: Peanuts-only profile, provisional --> |
-| [Pikmin 4](0100B7C00933A000/README.md) | `0100B7C00933A000` | 1.1.1 | 10.4.8 | Unreal Engine 4.26.2 | NVN |
+| [Pikmin 4](0100B7C00933A000/README.md) | `0100B7C00933A000` | 1.1.1, 2.0.0 | 10.4.8 | Unreal Engine 4.26.2 | NVN |
 | [Pokémon Brilliant Diamond](0100000011D90000/README.md) | `0100000011D90000` | 1.3.0 | 11.4.3 | Unity 2019.4.27f1 IL2CPP | NVN |
 | [Pokémon Legends: Arceus](01001F5010DFA000/README.md) | `01001F5010DFA000` | 1.1.1 | 11.4.0 | Game Freak's engine (between Sword's and Trinity) | NVN |
 | [Pokémon Legends: Z-A](0100F43008C44000/README.md) | `0100F43008C44000` | 2.0.2 | 19.3.11 | Game Freak's Trinity engine | NVN · [AYN Thor](0100F43008C44000/README.md#peanuts-native-on-android) | <!-- PEANUTS -->
@@ -249,6 +251,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [SteamWorld Heist II](010089C01E9CA000/README.md) | `010089C01E9CA000` | 1.5.1 | 17.5.6 | Thunderful's own engine (SteamWorld) | NVN |
 | [SteamWorld Heist: Ultimate Edition](010016100A186000/README.md) | `010016100A186000` | 2.2.1 | 4.5.0 | Image & Form's own engine (SteamWorld) | NVN |
 | [Steven Universe: Save the Light](010008C00B2F2000/README.md) | `010008C00B2F2000` | 1.0.2 | 4.5.0 | Unity 2017.4.1f1 IL2CPP, FMOD | NVN |
+| [Steven Universe: Unleash the Light](0100599012F08000/README.md) | `0100599012F08000` | 4.0.2 | 14.3.0 | Unity 2020.3.35f1 IL2CPP, FMOD | NVN |
 | [STORY OF SEASONS: Grand Bazaar](0100DAE01E4C8000/README.md) | `0100DAE01E4C8000` | v655360 | 18.3.5 | Unity 2020.3 IL2CPP | NVN <!-- PEANUTS: Peanuts-only profile --> |
 | [Streets of Rage 4](0100EC9010258000/README.md) | `0100EC9010258000` | 1.0.9 | 9.3.1 | MonoGame (C# → C++ by BRUTE) | NVN |
 | [Subnautica](0100429011144000/README.md) | `0100429011144000` | 1.23.83358 | 13.3.5 | Unity 2019.4.36f1 IL2CPP, FMOD | NVN |
@@ -264,7 +267,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [Stray](010075101EF84000/README.md) | `010075101EF84000` | 1.0.0 (base) | 17.5.6 | Unreal Engine 4 | NVN <!-- PEANUTS: Peanuts-only profile --> |
 | [Super Mario Galaxy 2](0100FD8022DAA000/README.md) | `0100FD8022DAA000` | 1.4.0 | 18.3.5 | NERD's Hagi Wii layer (recompiled PowerPC) | Vulkan |
 | [Stray](010075101EF84000/README.md) | `010075101EF84000` | 1.0.0 (base) | 17.5.6 | Unreal Engine 4 | NVN <!-- PEANUTS: Peanuts-only profile --> |
-| [Super Mario Odyssey](0100000000010000/README.md) | `0100000000010000` | 1.4.1 | 7.3.2 | Nintendo EPD (sead / agl, NintendoWare) | NVN |
+| [Super Mario Odyssey](0100000000010000/README.md) | `0100000000010000` | 1.3.0, 1.4.1 | 7.3.2 | Nintendo EPD (sead / agl, NintendoWare) | NVN |
 | [Stray](010075101EF84000/README.md) | `010075101EF84000` | 1.0.0 (base) | 17.5.6 | Unreal Engine 4 | NVN <!-- PEANUTS: Peanuts-only profile --> |
 | [Super Mario Party Jamboree](0100965017338000/README.md) | `0100965017338000` | 2.3.0 | 17.5.9 | NintendoWare Bezel Engine 2.9 | NVN |
 | [Super Mario RPG](0100BC0018138000/README.md) | `0100BC0018138000` | 1.0.1 | 14.3.1 | Unity 2021.3.15f1 IL2CPP, CRIWARE | NVN <!-- PEANUTS: nxnative's profile, taken as it is --> |
@@ -293,6 +296,7 @@ One row per profile; the notes are each profile's `README.md`.
 | [Trails in the Sky 1st Chapter](01002C9022770000/README.md) | `01002C9022770000` | 1.0.7, 1.0.8 | 21.4.4 | Nihon Falcom | NVN | <!-- PEANUTS -->
 | [Trails in the Sky 2nd Chapter](01007A2027548000/README.md) | `01007A2027548000` | 1.0.3 | 21.4.4 | Nihon Falcom | NVN | <!-- PEANUTS -->
 | [TRIANGLE STRATEGY](0100CC80140F8000/README.md) | `0100CC80140F8000` | 1.1.1 | 12.3.2 | Unreal Engine 4.27 | NVN |
+| [TUNIC](0100DA801624E000/README.md) | `0100DA801624E000` | 1.0.3 | 14.3.0 | Unity 2020.3.36f1 IL2CPP, FMOD | NVN |
 | [Unicorn Overlord](010069401ADB8000/README.md) | `010069401ADB8000` | 1.05 | 16.2.4 | Vanillaware's engine | NVN |
 | [Unicorn Overlord, Asian release](010054B01AD92000/README.md) | `010054B01AD92000` | 1.05 | 16.2.4 | Vanillaware's engine | NVN |
 | [Untitled Goose Game](010082400BCC6000/README.md) | `010082400BCC6000` |  | 8.2.0 | Unity 2018.4.1f1 IL2CPP, FMOD | NVN <!-- PEANUTS: Peanuts-only profile --> |
