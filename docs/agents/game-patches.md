@@ -999,10 +999,10 @@ Every patch bound tighter than it could be: the open gaps, then the blocked, kep
 - **`build` → `engine`**, frame rate, gap, judgement: Unity's Application.targetFrameRate at a fixed address. An IL2CPP player registers the setter by its icall name, so the field can be found in any Unity game; whether to raise it stays the profile's
 
 - **1.1.14 `main`** `30daeef6…`
-  - profile [game.tsv:47](../../dm/games/01003DC0144B6000/game.tsv#L47): engine frame limit set to fps_target (profile fps_lock row): Unity vSyncCount (quality level 0)
-  - profile [game.tsv:48](../../dm/games/01003DC0144B6000/game.tsv#L48): engine frame limit set to fps_target (profile fps_lock row): Unity fixedDeltaTime
-  - profile [game.tsv:49](../../dm/games/01003DC0144B6000/game.tsv#L49): engine frame limit set to fps_target (profile fps_lock row): Unity fixedDeltaTime (second copy)
-  - profile [game.tsv:50](../../dm/games/01003DC0144B6000/game.tsv#L50): engine frame limit set to fps_target (profile fps_lock row): Unity fixed rate
+  - profile [game.tsv:45](../../dm/games/01003DC0144B6000/game.tsv#L45): engine frame limit set to fps_target (profile fps_lock row): Unity vSyncCount (quality level 0)
+  - profile [game.tsv:46](../../dm/games/01003DC0144B6000/game.tsv#L46): engine frame limit set to fps_target (profile fps_lock row): Unity fixedDeltaTime
+  - profile [game.tsv:47](../../dm/games/01003DC0144B6000/game.tsv#L47): engine frame limit set to fps_target (profile fps_lock row): Unity fixedDeltaTime (second copy)
+  - profile [game.tsv:48](../../dm/games/01003DC0144B6000/game.tsv#L48): engine frame limit set to fps_target (profile fps_lock row): Unity fixed rate
 
 ### Paper Mario: The Thousand-Year Door
 
